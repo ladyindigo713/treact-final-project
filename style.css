@@ -60,6 +60,22 @@ NAVBAR ↓
   text-decoration: none;
 }
 
+.nav__link::after {
+    content: '';
+   position: absolute;
+   left: 0; 
+   bottom: -6px;
+   width: 100%;
+    height: 2px;
+    background: #6415ff;
+    transition: all 300ms ease;
+    opacity: 0;
+}
+
+.nav__link:hover::after {
+    opacity: 1;
+}       
+
 .nav__link--primary {
   background-color: #6415ff;
   color: white;
@@ -87,7 +103,6 @@ nav {
     justify-content: space-between;
 align-items: center;
 }
-
 
 
 .btn__menu {
@@ -353,7 +368,7 @@ MOBILE RESPONSIVENESS ↓
   color: #243e63;
 }
 
-.row
+.row {
 width: 100%;
     max-width: 1280px;
     margin: 0 auto;
