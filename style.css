@@ -89,6 +89,7 @@ NAVBAR ↓
   transition: all 300ms ease;
 }
 
+
 nav {
     display: flex;
     padding-top: 32px;
@@ -160,7 +161,10 @@ align-items: center;
     border-radius: 500px;
     border: none;
 }
-
+.nav__link--primary:hover {
+    background-color: #4b0dbf;
+    color: #fff;
+}
 .menu--open .modal {
     visibility: visible;
     opacity: 1;
