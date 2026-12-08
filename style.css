@@ -13,6 +13,12 @@ body {
     overflow-x: hidden;
 }
 
+h1  {
+  font-size: 48px;
+  color: #1a202c;
+  line-height: 1.25;
+}
+
 .row {
     width: 100%;
     max-width: 1280px;
@@ -31,6 +37,12 @@ body {
 
 .purple {
     color: #6415ff;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #1a202c;
 }
 
 section {
@@ -189,6 +201,10 @@ header .row {
     display: flex;
     align-items: center;
     justify-content: space-between;
+}
+
+.header__description {
+ width: 40%;
 }
 
 .header__img--wrapper {
