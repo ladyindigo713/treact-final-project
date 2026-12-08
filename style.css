@@ -13,10 +13,21 @@ body {
     overflow-x: hidden;
 }
 
+a {
+    text-decoration: none;
+}
+
 h1  {
   font-size: 48px;
   color: #1a202c;
   line-height: 1.25;
+}
+
+header__description--para; {
+ 
+    font-size: 16px;
+    line-height: 1.5;
+    color: #1a202c;
 }
 
 .row {
