@@ -276,11 +276,18 @@ header .row {
     background-color: #3c0d99;
 }
 
-.header__customers {
+.header__email--text {
+margin-top: 80px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #a0aec0;
+  letter-spacing: 0.6px;
+}
+
+.header__customers--text {
   width: 100%;
   max-width: 400px;
   margin-top: 16px;
-  padding-right: 128px;
   opacity: 0.5;
 }
 
