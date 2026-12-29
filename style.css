@@ -260,6 +260,11 @@ header .row {
     border-color: #a0aec0
 }
 
+.header__email--input:focus,.header__email--input:active {
+    outline: none;
+    border-color: #6415ff;
+}
+
 .header__email--btn {
     position: absolute;
     right: 0;
